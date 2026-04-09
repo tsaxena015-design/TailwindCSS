@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-gray-100">
+
+    <nav class="bg-blue-600 text-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex justify-between h-16 items-center">
+                <!-- logo -->
+                <div class="text-xl font-bold">
+                    PN <span class="text-yellow-300">INFOSYS</span>
+                </div>
+
+                <!-- menu desktop -->
+                <div class="hidden md:flex space-x-6">
+                    <a href="" class="hover:text-yellow-300">Home</a>
+                    <a href="" class="hover:text-yellow-300">Courses</a>
+                    <a href="" class="hover:text-yellow-300">About</a>
+                    <a href="" class="hover:text-yellow-300">Contact</a>
+                </div>
+
+                <!-- button -->
+                <div class="hidden md:block">
+                    <a href="" class="bg-yellow-400 text-black px-4 py-2 rounded-lg hover:bg-yellow-300">Login</a>
+                </div>
+
+                <!--mobile menu-->
+                <button id="menuBtn" class="md:hidden text-2xl">
+                    &#9776;
+                </button>
+
+            </div>
+        </div>
+        <!-- max-w-7xl end-->
+
+
+        <!-- mobile menu start -->
+        <div id="mobileMenu" class="hidden md:hidden px-4 pb-4">
+            <a href="" class="block py-2">Home</a>
+            <a href="" class="block py-2">Courses</a>
+            <a href="" class="block py-2">About</a>
+            <a href="" class="block py-2">Contact</a>
+            <a href="" class="block bg-yellow-400 text-black px-4 py-2 rounded mt-2 text-center">Login</a>
+        </div>
+        <!-- mobile menu end-->
+    </nav>
+
+    <script>
+        const menuBtn = document.getElementById("menuBtn");
+        const mobileMenu = document.getElementById("mobileMenu");
+
+        menuBtn.addEventListener("click", () => {
+            mobileMenu.classList.toggle("hidden");
+        });
+    </script>
+
+</body>
+
+</html>
